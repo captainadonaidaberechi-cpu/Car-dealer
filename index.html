@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>My Car My Pride | Premium Car Parts & Accessories | Nigeria</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO ANIMATION -->
+<div id="introOverlay" class="intro-overlay">
+    <div class="intro-content">
+        <div class="intro-logo">MY CAR MY PRIDE</div>
+        <div class="intro-sub">PREMIUM CAR PARTS</div>
+        <div class="intro-loader"><span></span></div>
+    </div>
+</div>
+
+<!-- THEME TOGGLE BUTTON -->
+<div class="theme-toggle" id="themeToggle">
+    <i class="fas fa-sun" id="sunIcon"></i>
+    <i class="fas fa-moon" id="moonIcon" style="display: none;"></i>
+    <span class="theme-text" id="themeText">Dark Mode</span>
+</div>
+
+<!-- WHATSAPP CHAT BUTTON -->
+<a href="https://wa.me/2348138444055?text=Hello%21%20I%27m%20interested%20in%20car%20parts.%20Please%20help%20me." target="_blank" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- MAIN WEBSITE -->
+<div id="mainSite" class="main-site">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="https://videos.pexels.com/video-files/3190520/3190520-uhd_2560_1440_25fps.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge"><i class="fas fa-gear"></i> PREMIUM CAR PARTS DEALER</div>
+            <h1>My Car My Pride Limited</h1>
+            <div class="hero-tagline">DEALERS IN ALL KIND OF CAR PARTS</div>
+            <p>Your trusted source for genuine automotive parts, accessories, and performance upgrades in Nigeria.</p>
+            <div class="btn-group">
+                <a href="#products" class="btn-primary"><i class="fas fa-gear"></i> Browse Parts</a>
+                <a href="#contact" class="btn-outline"><i class="fas fa-headset"></i> Contact Us</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">Scroll to explore ▼</div>
+    </section>
+
+    <!-- SEARCH & FILTER SECTION -->
+    <div class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search by part name...">
+                </div>
+                <div class="filter-group">
+                    <select id="categoryFilter" class="filter-select">
+                        <option value="all">All Categories</option>
+                        <option value="Engine">Engine Parts</option>
+                        <option value="Brake">Brake System</option>
+                        <option value="Suspension">Suspension</option>
+                        <option value="Electrical">Electrical</option>
+                        <option value="Exhaust">Exhaust</option>
+                        <option value="Accessories">Accessories</option>
+                    </select>
+                    <select id="priceFilter" class="filter-select">
+                        <option value="all">All Prices (₦)</option>
+                        <option value="0-25000">Under ₦25,000</option>
+                        <option value="25000-75000">₦25,000 - ₦75,000</option>
+                        <option value="75000-150000">₦75,000 - ₦150,000</option>
+                        <option value="150000+">₦150,000+</option>
+                    </select>
+                    <button id="resetFilters" class="reset-btn"><i class="fas fa-undo"></i> Reset</button>
+                </div>
+            </div>
+            <div id="resultsCount" class="results-count">Showing all 12 products</div>
+        </div>
+    </div>
+
+    <!-- PRODUCTS SECTION - 12 CAR PARTS WITH NAIRA PRICES -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Premium Car Parts Collection</h2>
+                <div class="accent-line"></div>
+                <p class="sub">Genuine, high-quality automotive parts for all car models</p>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <div class="product-card" data-name="Performance Air Filter" data-category="Engine" data-price="25000">
+                    <div class="product-image"><img src="https://img-1.kwcdn.com/product/fancy/5cc42add-d15d-452a-b502-1391c3939894.jpg?imageView2/2/w/1300/q/80/format/avif" alt="Performance Air Filter"></div>
+                    <div class="product-info"><h3>Performance Air Filter</h3><div class="product-specs"><span>High Flow</span><span>Reusable</span></div><div class="product-price">₦25,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="Ceramic Brake Pads" data-category="Brake" data-price="45000">
+                    <div class="product-image"><img src="https://img-1.kwcdn.com/product/fancy/f05cde8f-dab1-483a-9f17-1f9274c5a3f3.jpg?imageView2/2/w/1300/q/80/format/avif" alt="Ceramic Brake Pads"></div>
+                    <div class="product-info"><h3>Ceramic Brake Pads</h3><div class="product-specs"><span>Low Dust</span><span>Long Life</span></div><div class="product-price">₦45,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="LED Headlight Kit" data-category="Electrical" data-price="65000">
+                    <div class="product-image"><img src="https://i.ebayimg.com/images/g/igMAAOSwry9me8zp/s-l1600.webp" alt="LED Headlight Kit"></div>
+                    <div class="product-info"><h3>LED Headlight Kit</h3><div class="product-specs"><span>6000K</span><span>Plug & Play</span></div><div class="product-price">₦65,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="Coilover Suspension Kit" data-category="Suspension" data-price="350000">
+                    <div class="product-image"><img src="https://i.ebayimg.com/images/g/QmIAAOSwlwxnhdm-/s-l1600.webp" alt="Coilover Suspension Kit"></div>
+                    <div class="product-info"><h3>Coilover Suspension Kit</h3><div class="product-specs"><span>Adjustable</span><span>Performance</span></div><div class="product-price">₦350,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="Stainless Steel Exhaust" data-category="Exhaust" data-price="185000">
+                    <div class="product-image"><img src="https://www.mijexhaust.com/wp-content/uploads/2025/04/541-twinovaltips-withperfinsert-tailpipe-highqualityexhaust-exhausttailpipe-stainlesssteeltailpipe-exhausttip-mijexhaust-walsall-5.jpg" alt="Stainless Steel Exhaust"></div>
+                    <div class="product-info"><h3>Stainless Steel Exhaust</h3><div class="product-specs"><span>Cat-back</span><span>Deep Tone</span></div><div class="product-price">₦185,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="Carbon Fiber Steering Wheel" data-category="Accessories" data-price="160000">
+                    <div class="product-image"><img src="https://www.shutterstock.com/image-photo/rome-italy-5-august-2025-600nw-2662216359.jpg" alt="Carbon Fiber Steering Wheel"></div>
+                    <div class="product-info"><h3>Carbon Fiber Steering Wheel</h3><div class="product-specs"><span>Sport</span><span>Leather Grip</span></div><div class="product-price">₦160,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="Turbocharger Kit" data-category="Engine" data-price="550000">
+                    <div class="product-image"><img src="https://i.ebayimg.com/images/g/kb4AAOSwv7doSLd5/s-l1600.webp" alt="Turbocharger Kit"></div>
+                    <div class="product-info"><h3>Turbocharger Kit</h3><div class="product-specs"><span>Performance</span><span>Universal Fit</span></div><div class="product-price">₦550,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="Racing Spark Plugs" data-category="Engine" data-price="20000">
+                    <div class="product-image"><img src="data:image/webp;base64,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" alt="Racing Spark Plugs"></div>
+                    <div class="product-info"><h3>Racing Spark Plugs</h3><div class="product-specs"><span>Iridium</span><span>Set of 4</span></div><div class="product-price">₦20,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="Premium Oil Filter" data-category="Engine" data-price="10000">
+                    <div class="product-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIZCWo613q3ASC7o3S54bZaMYK5d3RJsGeFw&s" alt="Premium Oil Filter"></div>
+                    <div class="product-info"><h3>Premium Oil Filter</h3><div class="product-specs"><span>Synthetic</span><span>High Capacity</span></div><div class="product-price">₦10,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="Smart Battery Charger" data-category="Electrical" data-price="40000">
+                    <div class="product-image"><img src="https://i.ebayimg.com/images/g/U7gAAeSwyAtpqCZ-/s-l1600.webp" alt="Smart Battery Charger"></div>
+                    <div class="product-info"><h3>Smart Battery Charger</h3><div class="product-specs"><span>6V/12V</span><span>Automatic</span></div><div class="product-price">₦40,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="All-Weather Floor Mats" data-category="Accessories" data-price="45000">
+                    <div class="product-image"><img src="https://i.ebayimg.com/images/g/d5cAAeSwntxp8izN/s-l1600.webp" alt="All-Weather Floor Mats"></div>
+                    <div class="product-info"><h3>All-Weather Floor Mats</h3><div class="product-specs"><span>Custom Fit</span><span>Heavy Duty</span></div><div class="product-price">₦45,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+                <div class="product-card" data-name="Radiator Cooling Fan" data-category="Engine" data-price="75000">
+                    <div class="product-image"><img src="https://i.ebayimg.com/images/g/uaUAAOSwrmZgRUaa/s-l1600.webp" alt="Radiator Cooling Fan"></div>
+                    <div class="product-info"><h3>Radiator Cooling Fan</h3><div class="product-specs"><span>High CFM</span><span>Low Noise</span></div><div class="product-price">₦75,000</div><a href="#" class="product-btn">Order Now</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header"><h2>Why Choose Us</h2><div class="accent-line"></div></div>
+            <div class="features-grid">
+                <div class="feature-card"><i class="fas fa-check-circle"></i><h3>Genuine Parts</h3><p>100% authentic products</p></div>
+                <div class="feature-card"><i class="fas fa-truck"></i><h3>Free Shipping</h3><p>On orders over ₦50,000</p></div>
+                <div class="feature-card"><i class="fas fa-shield-alt"></i><h3>1 Year Warranty</h3><p>On all products</p></div>
+                <div class="feature-card"><i class="fas fa-headset"></i><h3>24/7 Support</h3><p>Expert assistance</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION SECTION -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header"><h2>Frequently Asked Questions</h2><div class="accent-line"></div><p class="sub">Everything you need to know about our car parts</p></div>
+            <div class="faq-grid">
+                <div class="faq-item"><div class="faq-question"><span>Are your parts compatible with my car?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">Yes! Most parts are universal or have vehicle-specific fitment guides. Contact our support for compatibility checks.</div></div>
+                <div class="faq-item"><div class="faq-question"><span>What is your return policy?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">We offer 30-day hassle-free returns on all unused parts in original packaging.</div></div>
+                <div class="faq-item"><div class="faq-question"><span>Do you offer installation services?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">We have partnered with certified mechanics nationwide for professional installation.</div></div>
+                <div class="faq-item"><div class="faq-question"><span>How long does shipping take?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">Standard shipping takes 3-5 business days across Nigeria. Express shipping available at checkout.</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION - 12 CUSTOMER TESTIMONIALS -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header"><h2>What Our Customers Say</h2><div class="accent-line"></div><p class="sub">Over 5,000+ happy customers across Nigeria</p></div>
+            <div class="swiper testimonial-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/men/32.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"Best quality parts in Lagos! The brake pads are amazing and very durable."</div><div class="testimonial-author"><h4>Chukwudi Okonkwo</h4><span>Lagos</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/women/68.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"Fast delivery to Abuja and genuine products. Highly recommended!"</div><div class="testimonial-author"><h4>Amina Bello</h4><span>Abuja</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/men/45.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"The LED headlight kit transformed my car! Excellent customer service too."</div><div class="testimonial-author"><h4>Oluwaseun Adeyemi</h4><span>Ibadan</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/women/29.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"My Car My Pride is the best place for car parts in Port Harcourt. Very reliable!"</div><div class="testimonial-author"><h4>Ngozi Eze</h4><span>Port Harcourt</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/men/55.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"The turbocharger kit gave my car amazing power. Worth every naira!"</div><div class="testimonial-author"><h4>Emeka Okafor</h4><span>Enugu</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/women/42.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"Great prices and authentic parts. Will definitely shop again!"</div><div class="testimonial-author"><h4>Folake Williams</h4><span>Ikeja, Lagos</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/men/38.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"The coilover suspension transformed my ride quality. Very professional team."</div><div class="testimonial-author"><h4>Tunde Bakare</h4><span>Victoria Island</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/women/33.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"Fast shipping to Kano and excellent customer service. Highly satisfied!"</div><div class="testimonial-author"><h4>Fatima Sani</h4><span>Kano</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/men/47.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"Best place for car accessories in Benin. The floor mats are premium quality."</div><div class="testimonial-author"><h4>Osaro Edebiri</h4><span>Benin City</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/women/52.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"The carbon fiber steering wheel is absolutely gorgeous! Love my car now."</div><div class="testimonial-author"><h4>Chioma Nwosu</h4><span>Aba</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/men/41.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"Great prices compared to other dealers. The warranty gives me peace of mind."</div><div class="testimonial-author"><h4>Victor Nnamdi</h4><span>Owerri</span></div></div></div>
+                    <div class="swiper-slide"><div class="testimonial-card"><div class="testimonial-img"><img src="https://randomuser.me/api/portraits/women/61.jpg"></div><div class="testimonial-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><div class="testimonial-text">"The cooling fan works perfectly. Delivery was super fast. Thank you!"</div><div class="testimonial-author"><h4>Joy Akpan</h4><span>Uyo</span></div></div></div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header"><h2>Get In Touch</h2><div class="accent-line"></div><p class="sub">We're here to help you find the right parts</p></div>
+            <div class="contact-grid">
+                <div class="contact-card"><i class="fas fa-map-marker-alt"></i><h3>Visit Our Store</h3><p>Plot 24, Allen Avenue, Ikeja<br>Lagos, Nigeria</p></div>
+                <div class="contact-card"><i class="fas fa-phone-alt"></i><h3>Call Us</h3><p><a href="tel:+2348138444055">+234 813 844 4055</a></p><p><a href="tel:+2348138444055">+234 813 844 4055</a></p></div>
+                <div class="contact-card"><i class="fas fa-envelope"></i><h3>Email Us</h3><p><a href="mailto:info@mycarmypride.com.ng">info@mycarmypride.com.ng</a></p></div>
+            </div>
+            <div class="contact-form-wrapper">
+                <h3>Send us a Message</h3>
+                <form id="contactForm"><div class="form-group"><input type="text" placeholder="Full Name" required></div><div class="form-group"><input type="email" placeholder="Email Address" required></div><div class="form-group"><input type="tel" placeholder="Phone Number"></div><div class="form-group"><textarea rows="4" placeholder="Your Message..."></textarea></div><button type="submit" class="btn-primary" style="width:100%">Send Message</button></form>
+            </div>
+        </div>
+    </section>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column"><h4>My Car My Pride Limited</h4><p>Premium car parts dealer in Nigeria since 2010.</p><div class="social-icons"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div></div>
+            <div class="footer-column"><h4>Quick Links</h4><a href="#products">Our Parts</a><a href="#contact">Contact Us</a></div>
+            <div class="footer-column"><h4>Working Hours</h4><p>Mon-Sat: 10am - 8pm<br>Sunday: 11am - 5pm</p></div>
+        </div>
+        <div class="footer-bottom"><p>© 2026 My Car My Pride Limited | Dealers in All Kind of Car Parts | Serving Nigeria Since 2010</p></div>
+    </footer>
+</div>
+
+<!-- COOKIE CONSENT BANNER -->
+<div id="cookieConsent" class="cookie-consent">
+    <p><i class="fas fa-cookie-bite"></i> We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+    <div class="cookie-buttons"><button id="acceptCookies" class="cookie-accept">Accept</button><button id="declineCookies" class="cookie-decline">Decline</button></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
